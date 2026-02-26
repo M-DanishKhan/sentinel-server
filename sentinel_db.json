@@ -1,0 +1,36 @@
+{
+  "01bd1bb3-ef06-418a-87cc-1606bc07c8d3": {
+    "recipient": "",
+    "created_at": "2026-02-26T15:51:04.320Z",
+    "opens": 1,
+    "open_history": [
+      {
+        "timestamp": "2026-02-26T15:51:08.837Z",
+        "device": "::1 - Mozilla/5.0 (Windows NT 10.0; Win64; x64...",
+        "is_new_device": true,
+        "is_proxy": false
+      }
+    ],
+    "clicks": [],
+    "known_devices": [
+      "::1 - Mozilla/5.0 (Windows NT 10.0; Win64; x64..."
+    ]
+  },
+  "a1cd2192-a173-45be-acaf-a2197a44d74c": {
+    "recipient": "",
+    "created_at": "2026-02-26T15:54:15.217Z",
+    "opens": 1,
+    "open_history": [
+      {
+        "timestamp": "2026-02-26T15:54:21.409Z",
+        "device": "::1 - Mozilla/5.0 (Windows NT 10.0; Win64; x64...",
+        "is_new_device": true,
+        "is_proxy": false
+      }
+    ],
+    "clicks": [],
+    "known_devices": [
+      "::1 - Mozilla/5.0 (Windows NT 10.0; Win64; x64..."
+    ]
+  }
+}
